@@ -1,0 +1,228 @@
+/* style_cognitive.css - Cognitive Support / Beginner Specific Styles */
+
+.cognitive-mode {
+  /* Clean, uncluttered design */
+  background: #fafafa;
+}
+
+.cognitive-mode .card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 2px solid #e5e7eb;
+}
+
+/* Simplified, friendly color scheme */
+.cognitive-mode .primary-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  font-size: 1.375rem;
+  padding: 1.25rem 2rem;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.cognitive-mode .primary-btn:hover {
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Friendly, welcoming colors */
+.cognitive-mode h2 {
+  color: #059669;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cognitive-mode .help-banner {
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  border-color: #0284c7;
+  font-size: 1.125rem;
+}
+
+/* Step-by-step always visible and prominent */
+.cognitive-mode .step-breakdown {
+  display: block !important;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border: 3px solid #10b981;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 16px;
+}
+
+.cognitive-mode .step-breakdown h3 {
+  color: #065f46;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cognitive-mode .steps-list {
+  counter-reset: step-counter;
+  list-style: none;
+  padding: 0;
+  margin-left: 0;
+}
+
+.cognitive-mode .steps-list li {
+  counter-increment: step-counter;
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  border-left: 5px solid #10b981;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  font-size: 1.125rem;
+  line-height: 1.8;
+  position: relative;
+  padding-left: 4rem;
+}
+
+.cognitive-mode .steps-list li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: 1rem;
+  top: 1.25rem;
+  background: #10b981;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+/* Glossary items friendly and accessible */
+.cognitive-mode .glossary-item {
+  background: #fef3c7;
+  border: 2px solid #f59e0b;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+}
+
+.cognitive-mode .glossary-item strong {
+  color: #92400e;
+  font-size: 1.125rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.cognitive-mode .glossary-item p {
+  color: #78350f;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Templates organized and easy to scan */
+.cognitive-mode .template-category {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  border: 2px solid #e5e7eb;
+}
+
+.cognitive-mode .template-category h4 {
+  color: #0284c7;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.cognitive-mode .template-btn {
+  background: white;
+  border: 2px solid #0284c7;
+  color: #0c4a6e;
+  font-weight: 600;
+  justify-content: flex-start;
+}
+
+.cognitive-mode .template-btn:hover {
+  background: #e0f2fe;
+  border-color: #0369a1;
+  transform: translateX(8px);
+}
+
+/* Reading mode enhancements */
+.cognitive-mode .output.reading-mode {
+  background: #fffef0;
+  font-size: 1.25rem;
+  line-height: 2.2;
+  padding: 2.5rem;
+  max-width: 70ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Code blocks simplified */
+.cognitive-mode .output pre {
+  background: #f1f5f9;
+  color: #1e293b;
+  border: 2px solid #cbd5e1;
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+
+.cognitive-mode .output code {
+  background: #fef3c7;
+  color: #92400e;
+  padding: 3px 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Feedback section encouraging */
+.cognitive-mode .feedback-section {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-color: #f59e0b;
+}
+
+.cognitive-mode .feedback-section h3 {
+  color: #92400e;
+}
+
+.cognitive-mode .feedback-btn {
+  background: white;
+  border: 2px solid #f59e0b;
+  color: #92400e;
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.cognitive-mode .feedback-btn:hover {
+  background: #fffbeb;
+  border-color: #d97706;
+  transform: scale(1.05);
+}
+
+/* Distraction-free mode */
+.cognitive-mode.distraction-free .sidebar {
+  display: none;
+}
+
+.cognitive-mode.distraction-free .template-section {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* Progress with encouraging messages */
+.cognitive-mode #progress-text {
+  font-size: 1.125rem;
+  color: #059669;
+  font-weight: 600;
+}
+
+/* Remove overwhelming elements */
+.cognitive-mode * {
+  /* Smooth but not distracting animations */
+  transition-duration: 0.2s !important;
+}

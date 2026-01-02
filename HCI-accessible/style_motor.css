@@ -1,0 +1,141 @@
+/* style_motor.css - Motor Impairment Specific Styles */
+
+.motor-mode .template-row,
+.motor-mode .action-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+
+/* Extra large buttons */
+.motor-mode button,
+.motor-mode .control-btn,
+.motor-mode .primary-btn,
+.motor-mode .template-btn,
+.motor-mode .feedback-btn {
+  min-height: 64px !important;
+  min-width: 64px !important;
+  padding: 1.25rem 1.75rem !important;
+  font-size: 1.25rem !important;
+  border-radius: 12px !important;
+  border-width: 3px !important;
+  font-weight: 600 !important;
+}
+
+.motor-mode .primary-btn {
+  min-height: 72px !important;
+  font-size: 1.5rem !important;
+  padding: 1.5rem 2.5rem !important;
+}
+
+/* Extra spacing between interactive elements */
+.motor-mode .action-row {
+  gap: 1.5rem;
+}
+
+.motor-mode .template-row {
+  gap: 1.5rem;
+}
+
+.motor-mode .control-btn {
+  margin-bottom: 1.5rem !important;
+}
+
+/* Larger input fields */
+.motor-mode input,
+.motor-mode textarea {
+  padding: 1.25rem !important;
+  font-size: 1.25rem !important;
+  min-height: 60px !important;
+  border-width: 3px !important;
+}
+
+.motor-mode textarea {
+  min-height: 150px !important;
+}
+
+/* Number indicators for keyboard shortcuts */
+.btn-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  font-weight: 700;
+  margin-right: 0.75rem;
+  font-size: 1.125rem;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.motor-mode .primary-btn .btn-number {
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  background: #10b981;
+}
+
+/* Enhanced hover states with longer delay */
+.motor-mode button:hover {
+  transition: all 0.3s ease 0.3s;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Sticky focus states */
+.motor-mode *:focus {
+  outline: 5px solid #fbbf24 !important;
+  outline-offset: 5px !important;
+  box-shadow: 0 0 0 10px rgba(251, 191, 36, 0.2) !important;
+  position: relative;
+  z-index: 10;
+}
+
+/* Larger range sliders */
+.motor-mode input[type="range"] {
+  height: 16px !important;
+}
+
+.motor-mode input[type="range"]::-webkit-slider-thumb {
+  width: 36px !important;
+  height: 36px !important;
+}
+
+.motor-mode input[type="range"]::-moz-range-thumb {
+  width: 36px !important;
+  height: 36px !important;
+}
+
+/* Larger output labels */
+.motor-mode output {
+  font-size: 1.25rem !important;
+  padding: 0.75rem 1.25rem !important;
+  font-weight: 700 !important;
+}
+
+/* Prevent accidental clicks with visual feedback */
+.motor-mode button:active {
+  transform: scale(0.98);
+  box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Keyboard shortcut hints always visible */
+.motor-mode .shortcuts {
+  position: sticky;
+  top: 20px;
+  background: #fef3c7;
+  border: 3px solid #f59e0b;
+}
+
+.motor-mode kbd {
+  font-size: 1.125rem;
+  padding: 0.5rem 0.75rem;
+  min-width: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
